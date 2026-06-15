@@ -12,7 +12,16 @@
     {% block body %}
         
         <header>
-            {% block header %}{% endblock %}
+            {% block header %}
+            <div>
+                <a href="{{ path('app_home') }}">Home</a>
+            </div>
+            <ul>
+                {# todo: add real links when ready #}
+                <li><a href="{{ path('app_home') }}">Qui sommes-nous ?</a></li>
+                <li><a href="{{ path('app_home') }}">Connexion</a></li>
+            </ul>
+            {% endblock %}
         </header>
 
         <main>
