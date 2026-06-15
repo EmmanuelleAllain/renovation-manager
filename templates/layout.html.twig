@@ -1,6 +1,9 @@
 {% extends 'base.html.twig' %}
 
+{% block page_hero %}
+    {% block page_hero_content %}{% endblock %}
+{% endblock %}
+
 {% block content %}
-    {% block page_content %}
-    {% endblock %}
+    {% block page_content %}{% endblock %}
 {% endblock %}

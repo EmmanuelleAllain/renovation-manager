@@ -16,8 +16,14 @@
             {% include '_partials/header.html.twig' %}
         {% endblock %}
 
-        <main class="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
-            {% block content %}{% endblock %}
+        <main>
+            {% block page_hero %}{% endblock %}
+
+            {% block page_content_wrapper %}
+                <div class="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+                    {% block content %}{% endblock %}
+                </div>
+            {% endblock %}
         </main>
 
         <footer>
