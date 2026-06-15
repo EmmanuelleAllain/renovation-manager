@@ -64,12 +64,15 @@ lint-twig: ## Check twig files syntax
 	@$(SYMFONY) lint:twig templates/
 
 
-## —— Yarn 🐱 / JavaScript —————————————————————————————————————————————————————
+## —— JavaScript —————————————————————————————————————————————————————
 lint-js: ## Lints JS coding standarts
 	@$(NPX) eslint assets/js
 
 fix-js: ## Fixes JS files
 	@$(NPX) eslint assets/js --fix
+
+audit-js: ## Audit JavaScript dependencies
+	@$(SYMFONY) importmap:audit
 
 ## —— Composer 🧙 ——————————————————————————————————————————————————————————————
 composer: ## Run composer, pass the parameter "c=" to run a given command, example: make composer c='req symfony/orm-pack'
